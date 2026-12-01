@@ -5,7 +5,7 @@ layout: default
   <a class="blog-back" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">&larr;</span> All notes</a>
   <header class="blog-heading">
     {% if page.series %}<p class="blog-eyebrow">{{ page.series }}</p>{% endif %}
-    <h1{% if page.permalink == '/blog/justquant/' or page.slug == 'justquant' %} class="justquant-gradient-title"{% endif %}>{{ page.title }}</h1>
+    <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="blog-intro">{{ page.description }}</p>{% endif %}
     <div class="blog-article-meta">
       <span>{{ page.author | default: site.first_name }}</span>

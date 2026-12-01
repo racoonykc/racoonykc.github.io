@@ -3,7 +3,7 @@ layout: justquant
 title: JustQuant
 description: Plain low-bit operators. Intelligence preserved through progressive distillation.
 permalink: /projects/justquant/
-importance: 1
+importance: 2
 category: papers
 hide_page_header: true
 ---

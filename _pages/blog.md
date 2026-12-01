@@ -33,7 +33,6 @@ nav_order: 1
           <h2>
             <a
               href="{{ post.url | relative_url }}"
-              {% if is_justquant %}class="justquant-gradient-title"{% endif %}
             >{{ post.title }}</a>
           </h2>
           <p class="blog-entry-description">{{ post.description }}</p>

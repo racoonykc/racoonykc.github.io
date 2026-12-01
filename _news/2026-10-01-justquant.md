@@ -7,4 +7,4 @@ date_precision: month
 inline: true
 ---
 
-<a class="news-justquant-release" href="{{ '/projects/justquant/' | relative_url }}">We released <strong>JustQuant</strong>. <span aria-hidden="true">&#8599;</span></a>
+<a href="{{ '/projects/justquant/' | relative_url }}">We released <strong>JustQuant</strong>. <span aria-hidden="true">&#8599;</span></a>

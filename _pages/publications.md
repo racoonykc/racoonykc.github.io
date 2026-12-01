@@ -11,7 +11,7 @@ nav_order: 2
 
 <!-- Bibsearch Feature -->
 
-<p class="text-muted">* indicates equal contribution.</p>
+<p class="text-muted">* indicates equal contribution. † indicates corresponding authors.</p>
 
 {% include bib_search.liquid %}
 
