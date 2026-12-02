@@ -34,7 +34,11 @@
 </url>
 <url>
 <loc>https://racoonykc.github.io/news/2026-10-01-justquant/</loc>
-<lastmod>2026-10-01T12:00:00+00:00</lastmod>
+<lastmod>2026-10-01T20:00:00+08:00</lastmod>
+</url>
+<url>
+<loc>https://racoonykc.github.io/news/2026-11-01-insightpro/</loc>
+<lastmod>2026-11-01T20:00:00+08:00</lastmod>
 </url>
 <url>
 <loc>https://racoonykc.github.io/blog/justquant/</loc>
@@ -45,8 +49,12 @@
 <lastmod>2026-09-30T00:00:00+08:00</lastmod>
 </url>
 <url>
+<loc>https://racoonykc.github.io/projects/insightpro/</loc>
+<lastmod>2026-12-02T23:48:22+08:00</lastmod>
+</url>
+<url>
 <loc>https://racoonykc.github.io/projects/justquant/</loc>
-<lastmod>2026-09-30T05:58:45+08:00</lastmod>
+<lastmod>2026-12-02T23:48:22+08:00</lastmod>
 </url>
 <url>
 <loc>https://racoonykc.github.io/</loc>
@@ -56,6 +64,9 @@
 </url>
 <url>
 <loc>https://racoonykc.github.io/justquant/</loc>
+</url>
+<url>
+<loc>https://racoonykc.github.io/projects/justquant/video/</loc>
 </url>
 <url>
 <loc>https://racoonykc.github.io/music/</loc>
@@ -68,9 +79,5 @@
 </url>
 <url>
 <loc>https://racoonykc.github.io/publications/</loc>
-</url>
-<url>
-<loc>https://racoonykc.github.io/report.pdf</loc>
-<lastmod>2026-09-25T00:49:02+08:00</lastmod>
 </url>
 </urlset>
